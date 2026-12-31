@@ -44,6 +44,7 @@ A list of my favorite findings on MLOps
 - [Comet](https://www.comet.ml/site/) 
 - [ModelDB](https://github.com/VertaAI/modeldb/)
 - [Neptune AI](https://neptune.ai/)
+- [NeoMundi OpenTelemetry integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel)
 
 ## videos 
 - [A Chat with Andrew on MLOps: From Model-centric to Data-centric AI](https://www.youtube.com/watch?v=06-AZXmwHjo)
